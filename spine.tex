@@ -1,0 +1,20 @@
+% !TeX program = xelatex
+% 书脊是装订环节的独立文件，不应并入电子版论文 main.pdf。
+\documentclass[UTF8,zihao=-4,oneside,openany]{ctexbook}
+\usepackage[a4paper,margin=20mm]{geometry}
+\usepackage{graphicx}
+\pagestyle{empty}
+
+\newcommand{\spinetitle}{题目}
+\newcommand{\spineauthor}{姓名}
+
+\begin{document}
+\begin{center}
+  \fbox{%
+    \begin{minipage}[c][256mm][c]{12mm}
+      \centering\heiti
+      \rotatebox{90}{\spinetitle\qquad\spineauthor\qquad 长安大学}
+    \end{minipage}%
+  }
+\end{center}
+\end{document}

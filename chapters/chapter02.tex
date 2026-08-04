@@ -1,0 +1,47 @@
+\chapter{图表与数学公式示例}
+
+\section{数学公式}
+
+公式按章连续编号，编号置于行末并用圆括号括起。以一般状态空间模型为例：
+\begin{equation}
+  \bm{x}_{t+1}=f\!\left(\bm{x}_{t},\bm{u}_{t}\right)+\bm{\varepsilon}_{t}.
+  \label{eq:state-space}
+\end{equation}
+正文引用时写作“见式\eqref{eq:state-space}”或“由公式\eqref{eq:state-space}可知”。
+
+\section{插图}
+
+图应在正文第一次提及后尽快出现，并具有自明性。图题置于图下方，按章编号。
+\begin{figure}[htbp]
+  \centering
+  \fbox{\begin{minipage}[c][45mm][c]{0.68\textwidth}
+    \centering\songti\zihao{5}示例图区域：请替换为论文图片
+  \end{minipage}}
+  \caption{示例图片的规范排版}
+  \label{fig:sample}
+\end{figure}
+
+如图\ref{fig:sample}所示，图内文字、坐标名称、符号和单位应与正文保持一致。
+
+\section{三线表}
+
+表题置于表上方。三线表顶线和底线为 1.5 磅，表内线为 1 磅；表内文字采用五号字。
+\begin{table}[htbp]
+  \centering
+  \caption{示例数据的三线表排版}
+  \label{tab:sample}
+  \begin{tabularx}{\textwidth}{>{\centering\arraybackslash}X>{\centering\arraybackslash}X>{\centering\arraybackslash}X}
+    \toprule
+    指标 & 方案一 & 方案二 \\
+    \midrule
+    样本数 & 120 & 135 \\
+    平均值 & 36.8 & 39.2 \\
+    标准差 & 4.5 & 4.1 \\
+    \bottomrule
+  \end{tabularx}
+  \chdtablenote{此处填写必要的表格附注；没有附注时删除本行。}
+\end{table}
+
+\section{本章小结}
+
+本章给出了公式、插图和三线表的可复制示例。

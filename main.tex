@@ -1,0 +1,43 @@
+% !TeX program = xelatex
+% !BIB program = bibtex
+\documentclass{chduthesis}
+
+% 所有个人信息集中在此文件中修改。
+\input{config/metadata}
+
+\begin{document}
+
+% 中文封面、英文封面和声明页：单面排版，不计页码。
+\hypersetup{pageanchor=false}
+\makechdcover
+\makechddeclarations
+
+% 前置部分：从中文摘要开始采用小写罗马数字连续编号。
+\chdfrontmatter
+\include{frontmatter/abstract-cn}
+\include{frontmatter/abstract-en}
+\chdtableofcontents
+
+% 图表较少时，可注释掉下面两行。
+\chdlistoffigures
+\chdlistoftables
+\include{frontmatter/symbols}
+
+% 主体部分：从第一章开始采用阿拉伯数字连续编号并启用奇偶页眉。
+\chdmainmatter
+\include{chapters/chapter01}
+\include{chapters/chapter02}
+\include{chapters/conclusion}
+
+% 参考文献。
+\chdbibliography{references/references}
+
+% 附录（没有附录时，可注释掉下列两行）。
+\chdappendices
+\include{appendices/appendix-a}
+
+% 攻读学位期间取得的研究成果与致谢。
+\include{backmatter/achievements}
+\include{backmatter/acknowledgements}
+
+\end{document}
