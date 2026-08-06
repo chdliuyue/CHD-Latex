@@ -140,10 +140,13 @@
 \renewcommand{\theequation}{\arabic{chapter}.\arabic{equation}}
 \DeclareCaptionFont{chdcaption}{\songti\zihao{5}\bfseries\linespread{1}\selectfont}
 \captionsetup{font=chdcaption,labelsep=quad,justification=centering,singlelinecheck=true}
-\captionsetup[figure]{position=bottom,aboveskip=0.5\baselineskip,belowskip=0pt}
-\captionsetup[table]{position=top,aboveskip=0pt,belowskip=0.5\baselineskip}
-\setlength{\textfloatsep}{1.5\baselineskip}
-\setlength{\intextsep}{1.5\baselineskip}
+% 题注与图表内容之间统一为固定 6pt，避免因正文、题注字号及行距不同而产生尺度漂移。
+\captionsetup[figure]{position=bottom,skip=6pt,belowskip=0pt}
+\captionsetup[table]{position=top,skip=6pt,belowskip=0pt}
+% 文中浮动体采用较紧间距；页顶、页底浮动体适当加宽，以补偿其后标题段前距的合并。
+\setlength{\intextsep}{6pt plus 1pt minus 1pt}
+\setlength{\textfloatsep}{10pt plus 1pt minus 2pt}
+\setlength{\floatsep}{10pt plus 1pt minus 1pt}
 \renewcommand{\arraystretch}{1.3}
 \setlength{\tabcolsep}{0.5em}
 \setlength{\heavyrulewidth}{1.5pt}
