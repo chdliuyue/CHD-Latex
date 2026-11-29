@@ -181,7 +181,7 @@
   {\titlerule*[0.6pc]{.}\contentspage}
 
 % 参考文献：数字顺序制、排序压缩、上标标注。
-\bibliographystyle{gbt7714-numerical}
+\bibliographystyle{references/chdu-numerical}
 \citestyle{super}
 \setlength{\bibsep}{0pt}
 \AtBeginEnvironment{thebibliography}{\onehalfspacing\songti\zihao{-4}}
